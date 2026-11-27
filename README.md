@@ -61,3 +61,7 @@ The layout above is a **proposed structure**, not a claim that the experiment fi
 [Unity](https://github.com/MukhilDharan5/Unity) is the main cross-device project. **Unity_Xperimental** is where uncertain ideas can be explored independently without presenting them as supported Unity features.
 
 An experiment being listed here **does not mean** that it is functional, endorsed for everyday use, or scheduled for integration.
+
+## Related Unity projects
+
+The [Unity hub](https://github.com/MukhilDharan5/Unity) indexes the supported platform repositories, including [Unity Android](https://github.com/MukhilDharan5/Unity_Android), [Unity Linux](https://github.com/MukhilDharan5/Unity_Linux), and [Unity Phone](https://github.com/MukhilDharan5/Unity_Phone). The separate [experimental cellular call audio bridge](https://github.com/MukhilDharan5/Android_Privilaged_Call_Audio_Bridge) documents related feasibility research. These experiments are not automatically integrated into the platform.
