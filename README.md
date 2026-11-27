@@ -1,6 +1,6 @@
 # Unity_Xperimental
 
-**The experimental workspace for [Unity](https://github.com/MukhilDharan5/Unity_Linux).**
+**The experimental workspace for [Unity](https://github.com/MukhilDharan5/Unity).**
 
 Unity_Xperimental is a documentation-first repository for ideas, research, feasibility tests, and proof-of-concept implementations related to the Unity cross-device ecosystem.
 
@@ -32,7 +32,7 @@ This repository is **not** a production component of Unity. Experiments may be i
 
 **Known challenge:** Standard third-party Android applications generally cannot capture live cellular-call audio through ordinary recording APIs. Privileged permissions, system-level changes, or device-specific capabilities may be required, and some paths may remain blocked by the audio HAL or modem. **No working call-audio interception or bidirectional route is claimed here.**
 
-**Current status:** Research / proof-of-concept planning. Results and implementation details should be documented in `Android_Privilaged_Audio_Router/README.md` once that experiment's folder is added.
+**Current status:** Research / proof-of-concept planning. The separate [experimental cellular call audio bridge](https://github.com/MukhilDharan5/Android_Privilaged_Call_Audio_Bridge) documents related feasibility work and its limitations. Live call-audio extraction, injection and the proposed bridge have not been verified.
 
 ## Repository organization
 
@@ -58,6 +58,6 @@ The layout above is a **proposed structure**, not a claim that the experiment fi
 
 ## Relationship to Unity
 
-[Unity](https://github.com/MukhilDharan5/Unity_Linux) is the main cross-device project. **Unity_Xperimental** is where uncertain ideas can be explored independently without presenting them as supported Unity features.
+[Unity](https://github.com/MukhilDharan5/Unity) is the main cross-device project. **Unity_Xperimental** is where uncertain ideas can be explored independently without presenting them as supported Unity features.
 
 An experiment being listed here **does not mean** that it is functional, endorsed for everyday use, or scheduled for integration.
